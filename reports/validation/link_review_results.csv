@@ -1,0 +1,3 @@
+confidence,reviewed,unsure,correct,incorrect,precision_pct,ci95_low_pct,ci95_high_pct
+high,100,1,98,1,99.0,94.5,99.8
+medium,30,1,27,2,93.1,78.0,98.1
