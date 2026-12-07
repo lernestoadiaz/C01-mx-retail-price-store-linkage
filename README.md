@@ -73,5 +73,8 @@ python src/make_report.py            # report, charts and sample
 ```
 Outputs: `data/processed/prices_clean.parquet`, `data/processed/stores_linked.parquet` and `data/processed/exports/`. Requires Python 3.12 or newer.
 
+## License
+Code: [MIT](LICENSE). Data: see the source licenses in [Data](#data); derived data keep those terms.
+
 ## About
 Luis Acosta — Data & BI Analyst.
