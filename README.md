@@ -29,7 +29,7 @@ A retail pricing team monitors competitor prices from Profeco's *Quién es Quié
 |---|---|---|
 | Source | [Profeco — *Quién es Quién en los Precios* 2026](https://www.datos.gob.mx/dataset/programa_quien_es_quien_precios_2026) (datos.gob.mx) | [INEGI — *Directorio Estadístico Nacional de Unidades Económicas* (DENUE)](https://inegi.org.mx/app/descarga/) |
 | License | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | INEGI free-use terms: *Fuente: INEGI, DENUE* |
-| Edition / downloaded | July 2026, downloaded 2026-12-01 | Edition 2026-11 (data dictionary dated 2026-11-25) |
+| Edition / downloaded | July 2026, downloaded 2026-12-01 | Edition 2026-11 (data dictionary dated 2026-11-25), downloaded 2026-12-03 |
 | Size | 1,410,532 rows · 445 MB · 2 CSV files | 3,226,286 rows · 1.8 GB · 5 CSV files (manufacturing 31–33 and retail 46) |
 
 Raw files are larger than GitHub allows, so they are not in the repository. Download them from the sources above into `data/raw/2026-07_qqp/` and `data/raw/2026-11_denue/`. A ready-to-use sample is in `data/sample/` (full store master and every price for one state); the full outputs are attached to the GitHub Release.

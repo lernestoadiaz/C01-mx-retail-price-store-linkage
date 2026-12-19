@@ -29,7 +29,7 @@ Un equipo de precios de una cadena minorista monitorea a la competencia con *Qui
 |---|---|---|
 | Fuente | [Profeco — *Quién es Quién en los Precios* 2026](https://www.datos.gob.mx/dataset/programa_quien_es_quien_precios_2026) (datos.gob.mx) | [INEGI — *Directorio Estadístico Nacional de Unidades Económicas* (DENUE)](https://inegi.org.mx/app/descarga/) |
 | Licencia | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) | Términos de libre uso del INEGI: *Fuente: INEGI, DENUE* |
-| Edición / descarga | Julio 2026, descargado el 2026-12-01 | Edición 2026-11 (diccionario de datos del 2026-11-25) |
+| Edición / descarga | Julio 2026, descargado el 2026-12-01 | Edición 2026-11 (diccionario de datos del 2026-11-25), descargado el 2026-12-03 |
 | Tamaño | 1,410,532 filas · 445 MB · 2 CSV | 3,226,286 filas · 1.8 GB · 5 CSV (manufactura 31–33 y comercio al por menor 46) |
 
 Los archivos originales superan el límite de GitHub, por eso no están en el repositorio. Descárgalos de las fuentes anteriores en `data/raw/2026-07_qqp/` y `data/raw/2026-11_denue/`. En `data/sample/` hay una muestra lista para usar (maestro completo de tiendas y todos los precios de un estado); los resultados completos están en el Release de GitHub.
